@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Duel — two-player fighting game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game-shell">
+  <canvas id="stage" width="1280" height="720"></canvas>
+  <button id="pause-button" type="button">Pause</button>
+  <div id="overlay">
+    <h1 id="overlay-title">EMBER DUEL</h1>
+    <p id="overlay-text"></p>
+    <p id="overlay-controls">
+      P1: A/D move · W jump · S block · F light · G heavy · H ember shard<br>
+      P2: arrow keys move/jump/block · , light · . heavy · / ember shard<br>
+      Double-tap a direction to dash. Best of three rounds.
+    </p>
+    <button id="start-button" type="button">Start match</button>
+  </div>
+</main>
+<script type="module" src="src/game-loop.js"></script>
+</body>
+</html>
